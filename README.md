@@ -2,20 +2,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 ============================================================================================================================
 
 
-<a href="https://tryhackme.com/r/p/benzova"> <img src="https://tryhackme-badges.s3.amazonaws.com/benzova.png" alt="Your Image Badge" />
-<div><a href="https://roadmap.sh"><img src="https://roadmap.sh/card/wide/685cb4ee692da1a94ed52e46?variant=light&roadmaps=cyber-security" alt="roadmap.sh"/></a></div>
-
 </a>
-
-
-
-* 🌍  I'm based in Thailand
-* ✉️  You can contact me at [benzph01@gmail.com](mailto:benzph01@gmail.com)
-* 🖥️  See my portfolio at [Tryhackme](http://https://tryhackme.com/r/p/benzova)
-* 🧠  I'm learning Cyber Security \[ Penetration Tester \]
-<a href="https://www.github.com/Phatch1" target="_blank" rel="noreferrer">
-<img src="https://img.shields.io/github/followers/Phatch1?logo=github&style=for-the-badge&color=facc15&labelColor=000000" /></a>
-
 
 Skills
 
